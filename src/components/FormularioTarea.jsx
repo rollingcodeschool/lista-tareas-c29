@@ -1,9 +1,24 @@
 const FormularioTarea = () => {
-    return (
-        <div>
-            <p>formulario</p>
+  return (
+    <section className='container'>
+      <form>
+        <div className="mb-3">
+          <label htmlFor="tarea" className="form-label">
+            Agregar Tarea
+          </label>
+          <input
+            type="text"
+            className="form-control"
+            id="tarea"
+            placeholder="Ej: nueva tarea"
+          />
         </div>
-    );
+        <button type="submit" className="btn btn-primary">
+          Enviar
+        </button>
+      </form>
+    </section>
+  );
 };
 
 export default FormularioTarea;
