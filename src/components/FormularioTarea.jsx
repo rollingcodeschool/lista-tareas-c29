@@ -8,6 +8,16 @@ const [tareas, setTareas] = useState([])
 const handleSubmit = (e)=>{
     e.preventDefault()
     //agregar validaciones
+    if(tarea.length > 100){
+        return alert('Ingresaste un texto demasiado largo')
+    }
+    if(tarea.trim().length === 0){
+         return alert('Debes ingresar algún caracter')
+    }
+    const regExp = /^[a-zA-Z0-9ñÑáéíóúÁÉÍÓÚ ]+$/;
+    if (!regExp.test(tarea.trim())) {
+        return alert('No puedes agregar caracteres especiales, solo letras y números')
+    }
     setTareas([...tareas,tarea])
     //limpiar el formulario
     setTarea('')
