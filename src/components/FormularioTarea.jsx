@@ -7,6 +7,10 @@ const [tareas, setTareas] = useState([])
 
 const handleSubmit = (e)=>{
     e.preventDefault()
+    //agregar validaciones
+    setTareas([...tareas,tarea])
+    //limpiar el formulario
+    setTarea('')
 }
 
   return (
@@ -22,6 +26,7 @@ const handleSubmit = (e)=>{
             id="tarea"
             placeholder="Ej: nueva tarea"
             onChange={(e)=> setTarea(e.target.value)}
+            value={tarea}
           />
         </div>
         <button type="submit" className="btn btn-primary">
