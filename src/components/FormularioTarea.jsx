@@ -1,3 +1,5 @@
+import ListaTareas from "./ListaTareas";
+
 const FormularioTarea = () => {
   return (
     <section className='container'>
@@ -17,6 +19,7 @@ const FormularioTarea = () => {
           Enviar
         </button>
       </form>
+      <ListaTareas></ListaTareas>
     </section>
   );
 };
