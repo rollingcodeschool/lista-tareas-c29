@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-    <header>
+    <header className="text-center my-3">
      <h1>Bienvenidos</h1>
     </header>
     <main>
