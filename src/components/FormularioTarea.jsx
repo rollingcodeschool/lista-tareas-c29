@@ -29,6 +29,12 @@ const handleSubmit = (e)=>{
     setTarea('')
 }
 
+const borrarTarea = (nombreTarea)=>{
+const tareasFiltradas = tareas.filter((item)=>item !== nombreTarea)
+//actualizar state tareas
+setTareas(tareasFiltradas)
+}
+
   return (
     <section className='container'>
       <form onSubmit={handleSubmit}>
@@ -49,7 +55,7 @@ const handleSubmit = (e)=>{
           Enviar
         </button>
       </form>
-      <ListaTareas tareas={tareas} ></ListaTareas>
+      <ListaTareas tareas={tareas} borrarTarea={borrarTarea}></ListaTareas>
     </section>
   );
 };
