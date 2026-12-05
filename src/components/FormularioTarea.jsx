@@ -18,6 +18,12 @@ const handleSubmit = (e)=>{
     if (!regExp.test(tarea.trim())) {
         return alert('No puedes agregar caracteres especiales, solo letras y números')
     }
+    //buscar tarea
+    const tareaBuscada = tareas.find((item)=> item.toLowerCase() === tarea.toLowerCase().trim())
+   //si existe una tarea buscada
+    if(tareaBuscada){
+        return alert('Ya existe una tarea con ese nombre')
+    }
     setTareas([...tareas,tarea])
     //limpiar el formulario
     setTarea('')
