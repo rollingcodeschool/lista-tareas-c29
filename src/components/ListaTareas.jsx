@@ -1,9 +1,13 @@
 import ItemTarea from "./ItemTarea";
 
-const ListaTareas = () => {
+const ListaTareas = ({tareas}) => {
+
   return (
     <ul className="list-group my-4">
-      <ItemTarea></ItemTarea>
+      {
+        tareas.map((tarea, indice)=><ItemTarea key={indice} tarea={tarea}></ItemTarea>)
+      }
+     
     </ul>
   );
 };

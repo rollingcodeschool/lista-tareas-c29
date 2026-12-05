@@ -43,7 +43,7 @@ const handleSubmit = (e)=>{
           Enviar
         </button>
       </form>
-      <ListaTareas></ListaTareas>
+      <ListaTareas tareas={tareas} ></ListaTareas>
     </section>
   );
 };
