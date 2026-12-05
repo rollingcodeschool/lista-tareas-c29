@@ -1,9 +1,17 @@
+import Footer from "./components/Footer"
+import FormularioTarea from "./components/FormularioTarea"
 
 function App() {
 
   return (
     <>
-     <h1>hola mundo</h1>
+    <header>
+     <h1>Bienvenidos</h1>
+    </header>
+    <main>
+     <FormularioTarea></FormularioTarea>
+    </main>
+    <Footer></Footer>
     </>
   )
 }
