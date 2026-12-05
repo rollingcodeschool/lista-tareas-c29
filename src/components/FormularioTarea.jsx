@@ -1,9 +1,14 @@
 import { useState } from "react";
 import ListaTareas from "./ListaTareas";
+import { useEffect } from "react";
 
 const FormularioTarea = () => {
 const [tarea, setTarea] = useState('')
 const [tareas, setTareas] = useState([])
+
+useEffect (()=>{
+    console.log('desde el ciclo de vida')
+},[tareas])
 
 const handleSubmit = (e)=>{
     e.preventDefault()
