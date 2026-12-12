@@ -4,10 +4,15 @@ import { useEffect } from "react";
 
 const FormularioTarea = () => {
 const [tarea, setTarea] = useState('')
-const [tareas, setTareas] = useState([])
+//leer localstorage
+const tareasLocalStorage = JSON.parse(localStorage.getItem('tareasKey')) || []
+console.log(JSON.parse(localStorage.getItem('tareasKey')) )
+const [tareas, setTareas] = useState(tareasLocalStorage)
 
 useEffect (()=>{
     console.log('desde el ciclo de vida')
+    //guardar en el localstorage
+    localStorage.setItem('tareasKey', JSON.stringify(tareas))
 },[tareas])
 
 const handleSubmit = (e)=>{
